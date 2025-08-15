@@ -2,16 +2,18 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Vinicius Gabriel Vaz Lomba
+Matricula: 899793
 
 ## Tela de inspeção com navegador
 
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Print1](images/Print%201.png)
 
 ## Tela de projeto no Replit
 
 `<Coloque aqui o print da tela do projeto no Replit>`
+![Print2](images/Print%202.png)
 
 
 ## Orientações sobre Linguagem MarkDown
